@@ -33,3 +33,5 @@ TypeScript-ready
 Fetch API + AbortController
 
 CSS3
+
+Next features coming in the future.
